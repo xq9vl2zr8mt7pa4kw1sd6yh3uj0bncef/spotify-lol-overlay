@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Spotify LoL Overlay</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="overlay">
+    <div id="drag-zone">⋮⋮</div>
+
+    <div id="volume-zone">
+      <input
+        id="volume-slider"
+        type="range"
+        min="0"
+        max="100"
+        value="50"
+        orient="vertical"
+      />
+    </div>
+
+    <div id="cover">
+      🎵
+    </div>
+
+    <div id="info">
+      <div id="title">Overlay prêt</div>
+      <div id="artist">Connexion Spotify nécessaire</div>
+
+      <div id="progress">
+        <div id="progress-bar"></div>
+      </div>
+
+      <div id="controls">
+        <button id="login">Login</button>
+        <button id="previous" aria-label="Musique précédente">⏮</button>
+        <button id="play" aria-label="Lecture / pause">⏯</button>
+        <button id="next" aria-label="Musique suivante">⏭</button>
+        <button id="queue" aria-label="File d'attente">☰</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="queue-panel" class="hidden">
+    <div id="queue-title">À venir</div>
+    <div id="queue-list"></div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
